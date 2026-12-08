@@ -1,0 +1,27 @@
+
+=== WS2 PART 1: BLS12-381 TOWER NORM SHOOTOUT (100000 exact samples each, target V ~ 2^117.56) ===
+Q(zeta_15) (4,3) L2 ball             | Nf=613.41+-27.28 | Ng=616.51+-9.27 | Sum=1229.93 | u=( 8.23, 8.28) | log2(rho_f*rho_g)= -49.43
+Q(zeta_15) (4,3) L3/4 shaped         | Nf=471.76+-36.31 | Ng=568.66+-12.25 | Sum=1040.42 | u=( 6.33, 7.63) | log2(rho_f*rho_g)= -36.48
+K3,19xPhi5 (12,1) non-CM (f deg 6)   | Nf=395.03+-42.90 | Ng=797.16+-7.48 | Sum=1192.18 | u=( 5.30,10.70) | log2(rho_f*rho_g)= -48.03
+Deg-12 (12,1) hypothet. CM (f deg 3) | Nf=197.54+-21.41 | Ng=797.16+-7.48 | Sum= 994.70 | u=( 2.65,10.70) | log2(rho_f*rho_g)= -35.20
+
+=== WS2 PART 2: BN254 MONIC_M1 vs FAMILY-A UNIT-TWIST & REAL 2-LP SMOOTHNESS ===
+BN254 MONIC_M1 (6,2) |N(w)|=216      | Nf=474.45+-16.19 | Ng=487.77+-6.18 | Sum= 962.22 | u=( 7.47, 7.68) | log2(rho_f*rho_g)= -42.42
+BN254 Unit-Twist (6,2) non-monic 36  | Nf=478.64+-15.69 | Ng=480.01+-6.18 | Sum= 958.66 | u=( 7.54, 7.56) | log2(rho_f*rho_g)= -42.13
+
+--- Real Scaled-u Exact Integer Norm 2-LP Smoothness Benchmark (Q(zeta_15), u = -5, 50,000 exact pairs) ---
+  B0=2^14, LP=2^20 (0.47s): f_0LP=97, f_1LP=491, f_2LP=525 | both_0LP=5, both_<=2LP=242 (2-LP multiplier = 48.40x) | E[v2(Ng)]=0.099
+
+=== WS2 PART 3: BLS12-381 NTT3_PRIMES SIGNED-SHOUP COMPATIBILITY AUDIT ===
+  NTT3_PRIME[0] = 2053641430080946177 (60.833 bits), v2(p-1) = 55, 2^63 / p = 4.491, 6.2p < 2^63? false
+  NTT3_PRIME[1] = 2013109033434611713 (60.804 bits), v2(p-1) = 52, 2^63 / p = 4.582, 6.2p < 2^63? false
+  NTT3_PRIME[2] = 1945555039024054273 (60.755 bits), v2(p-1) = 56, 2^63 / p = 4.741, 6.2p < 2^63? false
+  NOTE: BLS12-381 NTT3_PRIMES have 2^63/p in [4.49, 4.74] (< 6.2),
+        whereas 60.36-bit signed-Shoup primes p < 2^63/6.2 = 1.4876e18 give:
+  NEW 60b Signed-Shoup NTT3_PRIME[0] = 1067353111686807553 (59.8887 bits, v2=52, 2^63/p=8.641 >= 6.2!)
+  NEW 60b Signed-Shoup NTT3_PRIME[1] = 891712726219358209 (59.6294 bits, v2=53, 2^63/p=10.343 >= 6.2!)
+  NEW 60b Signed-Shoup NTT3_PRIME[2] = 459367161991790593 (58.6724 bits, v2=53, 2^63/p=20.078 >= 6.2!)
+  3-prime product = 2^178.1905 (2^180.6+ > max 56b-limb conv ~2^170!)
+  Live NTT(N=16384, p=1067353111686807553) completed in 4.320 ms (w=358609970433630998, a[0]=498335316405063059)
+
+WS2 Rust benchmark complete in 1.21s

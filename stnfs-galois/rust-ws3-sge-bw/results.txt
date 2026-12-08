@@ -1,0 +1,24 @@
+=== WS3 PART 1: GALOIS-COMPRESSED SGE PERCOLATION LADDER (U = 2^14 .. 2^19) ===
+Ring       log2(U)  exc    core_c    merged_c  avg_w     nl/U     sw_rat  lost_c   time_s  
+Z[zeta12]  2^14     0.44   15803     6573      21.69     0.40118  0.09178 0        0.08s
+Z[zeta12]  2^15     0.44   31511     13042     21.52     0.39801  0.09086 0        0.17s
+Z[zeta12]  2^16     0.44   63045     26095     21.61     0.39818  0.09127 0        0.36s
+Z[zeta12]  2^17     0.44   126203    51876     21.84     0.39578  0.09197 0        0.82s
+Z[zeta12]  2^18     0.44   252406    103742    21.79     0.39574  0.09176 0        1.75s
+Z[zeta12]  2^19     0.44   504735    207186    21.80     0.39518  0.09179 0        3.72s
+Z[zeta6]   2^14     0.04   14080     4688      36.29     0.28613  0.08668 0        0.06s
+Z[zeta6]   2^15     0.04   28350     9333      37.09     0.28482  0.08803 0        0.13s
+Z[zeta6]   2^16     0.04   56262     18506     37.13     0.28238  0.08734 0        0.28s
+Z[zeta6]   2^17     0.04   112739    36883     37.71     0.28139  0.08839 0        0.63s
+Z[zeta6]   2^18     0.04   225839    73939     37.58     0.28205  0.08834 0        1.38s
+Z[zeta6]   2^19     0.04   451326    147600    37.56     0.28152  0.08815 0        2.90s
+
+=== WS3 PART 2: FINITE-LENGTH BLOCK WIEDEMANN HANKEL RANK & FAILURE AUDIT (F_1000033) ===
+  Z[zeta_12] N=  64, (m,n)=( 8, 4), seq_len= 26 | planted_1D_ker=20/20 | exact_Hankel_rank(N-1)=20/20 (fail_rate=0.0000)
+  Z[zeta_12] N=  96, (m,n)=( 8, 8), seq_len= 26 | planted_1D_ker=20/20 | exact_Hankel_rank(N-1)=20/20 (fail_rate=0.0000)
+  Z[zeta_12] N= 128, (m,n)=(16, 8), seq_len= 26 | planted_1D_ker=20/20 | exact_Hankel_rank(N-1)=20/20 (fail_rate=0.0000)
+  Z[zeta_ 6] N= 128, (m,n)=(16, 8), seq_len= 26 | planted_1D_ker=20/20 | exact_Hankel_rank(N-1)=20/20 (fail_rate=0.0000)
+  Z[zeta_12] N= 192, (m,n)=(16,16), seq_len= 26 | planted_1D_ker=10/10 | exact_Hankel_rank(N-1)=10/10 (fail_rate=0.0000)
+  Z[zeta_ 6] N= 192, (m,n)=(16,16), seq_len= 26 | planted_1D_ker=10/10 | exact_Hankel_rank(N-1)=10/10 (fail_rate=0.0000)
+
+WS3 Rust simulation complete in 12.82s
